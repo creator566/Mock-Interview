@@ -1,0 +1,423 @@
+{
+  "aptitudeQuestions": [
+    {
+      "id": "apt_1",
+      "category": "quantitative",
+      "question": "If a train travels 120 km in 2 hours, what is its speed in m/s?",
+      "options": ["16.67 m/s", "33.33 m/s", "60 m/s", "120 m/s"],
+      "correctAnswer": 0,
+      "explanation": "Speed = 120km/2h = 60km/h = 60 × (1000/3600) = 16.67 m/s",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "apt_2",
+      "category": "logical",
+      "question": "If all roses are flowers and some flowers fade quickly, which of the following must be true?",
+      "options": [
+        "All roses fade quickly",
+        "Some roses fade quickly",
+        "No roses fade quickly",
+        "Cannot be determined"
+      ],
+      "correctAnswer": 3,
+      "explanation": "We cannot determine if roses specifically fade quickly, only that some flowers do.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "apt_3",
+      "category": "quantitative",
+      "question": "A shopkeeper marks his goods 40% above cost price and gives a discount of 10%. What is his profit percentage?",
+      "options": ["26%", "30%", "24%", "28%"],
+      "correctAnswer": 0,
+      "explanation": "Let CP = 100. MP = 140. SP = 140 × 0.9 = 126. Profit = 26%",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "apt_4",
+      "category": "data-interpretation",
+      "question": "A company's revenue increased from $500,000 to $650,000. What is the percentage increase?",
+      "options": ["25%", "30%", "35%", "40%"],
+      "correctAnswer": 1,
+      "explanation": "Percentage increase = (150,000/500,000) × 100 = 30%",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "apt_5",
+      "category": "verbal",
+      "question": "Choose the word most similar in meaning to 'METICULOUS':",
+      "options": ["Careless", "Thorough", "Quick", "Simple"],
+      "correctAnswer": 1,
+      "explanation": "Meticulous means showing great attention to detail, similar to thorough.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "apt_6",
+      "category": "logical",
+      "question": "In a certain code, COMPUTER is written as RFUVQNPC. How is KEYBOARD written?",
+      "options": ["LFZCQBSE", "LFZDRCTF", "MFZCPAQD", "KFYBPAQD"],
+      "correctAnswer": 0,
+      "explanation": "Each letter is shifted +1 and then reversed: KEYBOARD → LFZCQBSE",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "apt_7",
+      "category": "quantitative",
+      "question": "If 20 workers can complete a job in 15 days, how many days will 30 workers take?",
+      "options": ["10 days", "12 days", "8 days", "9 days"],
+      "correctAnswer": 0,
+      "explanation": "Using work formula: 20 × 15 = 30 × x, x = 10 days",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "apt_8",
+      "category": "data-interpretation",
+      "question": "A pie chart shows: Product A: 40%, Product B: 35%, Product C: 25%. If total sales are $200,000, what are Product B's sales?",
+      "options": ["$60,000", "$70,000", "$80,000", "$90,000"],
+      "correctAnswer": 1,
+      "explanation": "35% of $200,000 = 0.35 × 200,000 = $70,000",
+      "difficulty": "Easy"
+    }
+  ],
+  "codingProblems": [
+    {
+      "id": "code_1",
+      "title": "Two Sum",
+      "difficulty": "Easy",
+      "topics": ["Array", "Hash Table"],
+      "companies": ["Google", "Amazon", "Microsoft"],
+      "description": "Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target. You may assume that each input would have exactly one solution, and you may not use the same element twice.",
+      "examples": [
+        {
+          "input": "nums = [2,7,11,15], target = 9",
+          "output": "[0,1]",
+          "explanation": "Because nums[0] + nums[1] == 9, we return [0, 1]"
+        },
+        {
+          "input": "nums = [3,2,4], target = 6",
+          "output": "[1,2]",
+          "explanation": "nums[1] + nums[2] = 2 + 4 = 6"
+        }
+      ],
+      "constraints": [
+        "2 <= nums.length <= 10^4",
+        "-10^9 <= nums[i] <= 10^9",
+        "-10^9 <= target <= 10^9"
+      ],
+      "testCases": [
+        {
+          "input": "[2, 7, 11, 15]\\n9",
+          "expectedOutput": "[0, 1]"
+        },
+        {
+          "input": "[3, 2, 4]\\n6",
+          "expectedOutput": "[1, 2]"
+        },
+        {
+          "input": "[3, 3]\\n6",
+          "expectedOutput": "[0, 1]"
+        }
+      ],
+      "starterCode": {
+        "javascript": "function twoSum(nums, target) {\\n    // Write your code here\\n    \\n}",
+        "python": "def two_sum(nums, target):\\n    # Write your code here\\n    pass",
+        "java": "class Solution {\\n    public int[] twoSum(int[] nums, int target) {\\n        // Write your code here\\n        \\n    }\\n}",
+        "cpp": "class Solution {\\npublic:\\n    vector<int> twoSum(vector<int>& nums, int target) {\\n        // Write your code here\\n        \\n    }\\n};"
+      }
+    },
+    {
+      "id": "code_2",
+      "title": "Reverse String",
+      "difficulty": "Easy",
+      "topics": ["String", "Two Pointers"],
+      "companies": ["Facebook", "Apple"],
+      "description": "Write a function that reverses a string. The input string is given as an array of characters. You must do this by modifying the input array in-place with O(1) extra memory.",
+      "examples": [
+        {
+          "input": "['h','e','l','l','o']",
+          "output": "['o','l','l','e','h']",
+          "explanation": "Reverse the array in-place"
+        }
+      ],
+      "constraints": [
+        "1 <= s.length <= 10^5",
+        "s[i] is a printable ascii character"
+      ],
+      "testCases": [
+        {
+          "input": "['h','e','l','l','o']",
+          "expectedOutput": "['o','l','l','e','h']"
+        },
+        {
+          "input": "['H','a','n','n','a','h']",
+          "expectedOutput": "['h','a','n','n','a','H']"
+        }
+      ],
+      "starterCode": {
+        "javascript": "function reverseString(s) {\\n    // Write your code here\\n    \\n}",
+        "python": "def reverse_string(s):\\n    # Write your code here\\n    pass"
+      }
+    },
+    {
+      "id": "code_3",
+      "title": "Valid Palindrome",
+      "difficulty": "Easy",
+      "topics": ["String", "Two Pointers"],
+      "companies": ["Amazon", "Microsoft"],
+      "description": "A phrase is a palindrome if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward.",
+      "examples": [
+        {
+          "input": "\"A man, a plan, a canal: Panama\"",
+          "output": "true",
+          "explanation": "\"amanaplanacanalpanama\" is a palindrome"
+        },
+        {
+          "input": "\"race a car\"",
+          "output": "false",
+          "explanation": "\"raceacar\" is not a palindrome"
+        }
+      ],
+      "constraints": [
+        "1 <= s.length <= 2 * 10^5",
+        "s consists only of printable ASCII characters"
+      ],
+      "testCases": [
+        {
+          "input": "\"A man, a plan, a canal: Panama\"",
+          "expectedOutput": "true"
+        },
+        {
+          "input": "\"race a car\"",
+          "expectedOutput": "false"
+        },
+        {
+          "input": "\" \"",
+          "expectedOutput": "true"
+        }
+      ],
+      "starterCode": {
+        "javascript": "function isPalindrome(s) {\\n    // Write your code here\\n    \\n}",
+        "python": "def is_palindrome(s):\\n    # Write your code here\\n    pass"
+      }
+    }
+  ],
+  "technicalQuestions": [
+    {
+      "id": "tech_1",
+      "category": "Data Structures",
+      "question": "What is the time complexity of searching in a balanced Binary Search Tree?",
+      "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+      "correctAnswer": 1,
+      "explanation": "In a balanced BST, the height is log n, and search takes O(log n) time.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "tech_2",
+      "category": "Algorithms",
+      "question": "Which sorting algorithm has the best average-case time complexity?",
+      "options": ["Bubble Sort", "Quick Sort", "Insertion Sort", "Selection Sort"],
+      "correctAnswer": 1,
+      "explanation": "Quick Sort has O(n log n) average-case complexity, the best among these options.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "tech_3",
+      "category": "Operating Systems",
+      "question": "What is the main purpose of virtual memory?",
+      "options": [
+        "Speed up processing",
+        "Provide more RAM than physically available",
+        "Protect kernel memory",
+        "Store files permanently"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Virtual memory allows the system to use disk space as additional RAM, extending available memory.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "tech_4",
+      "category": "Database",
+      "question": "Which SQL command is used to retrieve data from a database?",
+      "options": ["GET", "SELECT", "RETRIEVE", "FETCH"],
+      "correctAnswer": 1,
+      "explanation": "SELECT is the SQL command used to query and retrieve data from database tables.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "tech_5",
+      "category": "Networking",
+      "question": "What is the default port number for HTTPS?",
+      "options": ["80", "8080", "443", "22"],
+      "correctAnswer": 2,
+      "explanation": "HTTPS (HTTP Secure) uses port 443 by default.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "tech_6",
+      "category": "OOP",
+      "question": "Which OOP principle allows a class to inherit properties from another class?",
+      "options": ["Encapsulation", "Polymorphism", "Inheritance", "Abstraction"],
+      "correctAnswer": 2,
+      "explanation": "Inheritance allows a class to acquire properties and methods from a parent class.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "tech_7",
+      "category": "Data Structures",
+      "question": "Which data structure uses LIFO (Last In First Out) principle?",
+      "options": ["Queue", "Stack", "Tree", "Graph"],
+      "correctAnswer": 1,
+      "explanation": "Stack follows LIFO - the last element added is the first one to be removed.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "tech_8",
+      "category": "Web Development",
+      "question": "What does REST stand for in RESTful APIs?",
+      "options": [
+        "Remote State Transfer",
+        "Representational State Transfer",
+        "Resource State Transfer",
+        "Remote System Transfer"
+      ],
+      "correctAnswer": 1,
+      "explanation": "REST stands for Representational State Transfer, an architectural style for web services.",
+      "difficulty": "Medium"
+    }
+  ],
+  "softSkillsQuestions": [
+    {
+      "id": "soft_1",
+      "category": "Behavioral",
+      "question": "Tell me about a time when you had to work with a difficult team member. How did you handle it?",
+      "type": "subjective",
+      "tips": [
+        "Use the STAR method (Situation, Task, Action, Result)",
+        "Focus on communication and conflict resolution",
+        "Show empathy and professionalism",
+        "Highlight the positive outcome"
+      ],
+      "sampleAnswer": "In my previous project, I worked with a team member who frequently missed deadlines. I scheduled a private meeting to understand their challenges. They were overwhelmed with tasks. I suggested redistributing work and implementing daily check-ins. This improved their performance, and we completed the project successfully."
+    },
+    {
+      "id": "soft_2",
+      "category": "Leadership",
+      "question": "Describe a situation where you had to lead a team under pressure.",
+      "type": "subjective",
+      "tips": [
+        "Demonstrate decision-making skills",
+        "Show how you motivated the team",
+        "Explain your approach to handling stress",
+        "Quantify the results if possible"
+      ],
+      "sampleAnswer": "During a product launch with a tight deadline, our lead developer fell ill. I took charge, redistributed tasks based on team strengths, and organized daily stand-ups. I maintained transparent communication and celebrated small wins. We delivered on time, and the product received positive feedback."
+    },
+    {
+      "id": "soft_3",
+      "category": "Problem Solving",
+      "question": "Give an example of a complex problem you solved. What was your approach?",
+      "type": "subjective",
+      "tips": [
+        "Explain your analytical process",
+        "Show creativity and critical thinking",
+        "Mention tools or methodologies used",
+        "Highlight collaboration if applicable"
+      ],
+      "sampleAnswer": "Our application faced performance issues during peak hours. I analyzed logs, identified database queries as bottlenecks, implemented caching strategies, and optimized queries. I also set up monitoring dashboards. Performance improved by 60%, and we handled 3x more concurrent users."
+    },
+    {
+      "id": "soft_4",
+      "category": "Communication",
+      "question": "How do you explain technical concepts to non-technical stakeholders?",
+      "type": "mcq",
+      "options": [
+        "Use technical jargon to show expertise",
+        "Use analogies and simple language",
+        "Avoid explaining and just provide results",
+        "Ask them to learn technical terms first"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Using analogies and simple language helps non-technical stakeholders understand complex concepts without feeling overwhelmed."
+    },
+    {
+      "id": "soft_5",
+      "category": "Adaptability",
+      "question": "Tell me about a time when you had to quickly learn a new technology or skill.",
+      "type": "subjective",
+      "tips": [
+        "Show your learning approach",
+        "Mention resources you used",
+        "Explain how you applied the knowledge",
+        "Discuss the outcome"
+      ],
+      "sampleAnswer": "When our team decided to migrate to React, I had no prior experience. I took an online course, built a personal project, and joined community forums. Within two weeks, I contributed to the migration. I also created documentation for the team, making the transition smoother."
+    },
+    {
+      "id": "soft_6",
+      "category": "Teamwork",
+      "question": "What role do you typically take in a team environment?",
+      "type": "mcq",
+      "options": [
+        "Always the leader",
+        "Flexible based on team needs",
+        "Prefer to work independently",
+        "Only follow others' directions"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Being flexible and adapting to team needs shows maturity and collaborative skills."
+    },
+    {
+      "id": "soft_7",
+      "category": "Time Management",
+      "question": "How do you prioritize tasks when you have multiple deadlines?",
+      "type": "subjective",
+      "tips": [
+        "Mention prioritization frameworks (Eisenhower Matrix, etc.)",
+        "Discuss communication with stakeholders",
+        "Show organizational skills",
+        "Explain how you handle conflicts"
+      ],
+      "sampleAnswer": "I use the Eisenhower Matrix to categorize tasks by urgency and importance. I communicate with stakeholders about realistic timelines. I break large tasks into smaller milestones and use project management tools to track progress. If conflicts arise, I negotiate deadlines based on business impact."
+    },
+    {
+      "id": "soft_8",
+      "category": "Conflict Resolution",
+      "question": "When team members disagree on an approach, what do you do?",
+      "type": "mcq",
+      "options": [
+        "Side with the senior member",
+        "Let them figure it out",
+        "Facilitate discussion to find common ground",
+        "Make the decision yourself"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Facilitating discussion encourages collaboration and often leads to better solutions than individual decisions."
+    }
+  ],
+  "companies": [
+    {
+      "name": "Google",
+      "rounds": ["Aptitude", "Coding (2 rounds)", "Technical", "HR"],
+      "focusAreas": ["Data Structures", "Algorithms", "System Design", "Problem Solving"]
+    },
+    {
+      "name": "Amazon",
+      "rounds": ["Aptitude", "Coding", "Technical", "Leadership Principles", "HR"],
+      "focusAreas": ["Data Structures", "OOP", "AWS Knowledge", "Customer Obsession"]
+    },
+    {
+      "name": "Microsoft",
+      "rounds": ["Aptitude", "Coding", "Technical", "System Design", "HR"],
+      "focusAreas": ["Algorithms", ".NET", "Azure", "Team Collaboration"]
+    },
+    {
+      "name": "Infosys",
+      "rounds": ["Aptitude", "Coding", "Technical", "HR"],
+      "focusAreas": ["Basic Programming", "Database", "Communication Skills"]
+    },
+    {
+      "name": "TCS",
+      "rounds": ["Aptitude", "Coding", "Technical", "HR"],
+      "focusAreas": ["Quantitative", "Verbal", "Basic Coding", "Soft Skills"]
+    }
+  ]
+}
